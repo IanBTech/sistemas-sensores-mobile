@@ -15,7 +15,7 @@ const styles = StyleSheet.create({
   container: {
     
     flex: 1,
-    backgroundColor: '#6ebfc4',
+    backgroundColor: '#00f2ff',
     alignItems: 'center',
     justifyContent: 'center',
   },
